@@ -14,14 +14,14 @@ selling *the same weights* at prices that differ by an order of magnitude.
   [`model_prices_and_context_window.json`](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) (MIT)
 
 <!-- BEGIN DATA -->
-_Last rebuilt: 2026-12-02 02:16 UTC_
+_Last rebuilt: 2026-12-03 07:08 UTC_
 
 | | |
 |---|---|
-| Price points | **4,114** |
-| Model families | **1,709** (1,415 chat) |
+| Price points | **4,121** |
+| Model families | **1,715** (1,420 chat) |
 | Providers | **127** |
-| Comparable across providers | **442** |
+| Comparable across providers | **443** |
 | Median price spread | **1.6×** |
 | Widest spread | **40.8×** |
 
