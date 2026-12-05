@@ -338,13 +338,13 @@ gpt-oss-20b,openai,chat,fireworks_ai,0.07,0.3,0.035,,131072,0,0,fireworks_ai/acc
 gpt-oss-20b,openai,chat,oci,0.07,0.3,,,131072,0,0,oci/openai.gpt-oss-20b
 gpt-oss-20b,openai,chat,tensormesh,0.07,0.28,0,,131072,0,0,tensormesh/openai/gpt-oss-20b
 gpt-oss-20b,openai,chat,bedrock_mantle,0.0721,0.309,,,131072,0,0,bedrock_mantle/ap-southeast-2/openai.gpt-oss-20b
-gpt-oss-20b,openai,chat,groq,0.075,0.3,0.0375,,131072,0,0,groq/openai/gpt-oss-20b
 gpt-oss-20b,openai,chat,bedrock_mantle,0.08,0.36,,,131072,0,0,bedrock_mantle/ap-northeast-1/openai.gpt-oss-20b
 gpt-oss-20b,openai,chat,bedrock_mantle,0.08,0.35,,,131072,0,0,bedrock_mantle/ap-south-1/openai.gpt-oss-20b
 gpt-oss-20b,openai,chat,bedrock_mantle,0.084,0.36,,,131072,0,0,bedrock_mantle/us-gov-west-1/openai.gpt-oss-20b
 gpt-oss-20b,openai,chat,bedrock_mantle,0.09,0.4,,,131072,0,0,bedrock_mantle/eu-central-1/openai.gpt-oss-20b
 gpt-oss-20b,openai,chat,replicate,0.09,0.36,,,131072,0,0,replicate/openai/gpt-oss-20b
 gpt-oss-20b,openai,chat,bedrock_mantle,0.11,0.47,,,131072,0,0,bedrock_mantle/eu-west-2/openai.gpt-oss-20b
+gpt-oss-20b,openai,chat,groq,0.17,0.36,0.09,,131072,0,0,groq/openai/gpt-oss-20b
 gpt-oss-20b,openai,chat,cloudflare,0.2,0.3,,,131072,0,0,cloudflare/@cf/openai/gpt-oss-20b
 minimax-m3,minimax,chat,empiriolabs,0.225,0.9,0.045,,1048576,0,0,empiriolabs/minimax-m3
 minimax-m3,minimax,chat,wandb,0.23,0.96,0.05,,1048576,0,0,wandb/MiniMaxAI/MiniMax-M3
@@ -1709,7 +1709,6 @@ gpt-5.5-pro,openai,chat,openai,30,180,,,1050000,0,0,gpt-5.5-pro
 gpt-oss-safeguard-20b,openai,chat,bedrock_converse,0.07,0.2,,,131072,0,0,openai.gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,bedrock_mantle,0.07,0.2,,,131072,0,0,bedrock_mantle/openai.gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,bedrock_mantle,0.0721,0.206,,,131072,0,0,bedrock_mantle/ap-southeast-2/openai.gpt-oss-safeguard-20b
-gpt-oss-safeguard-20b,openai,chat,groq,0.075,0.3,0.0375,,131072,0,0,groq/openai/gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,bedrock_converse,0.08,0.24,,,131072,0,0,bedrock/ap-northeast-1/openai.gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,bedrock_converse,0.08,0.23,,,131072,0,0,bedrock/eu-south-1/openai.gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,bedrock_mantle,0.08,0.24,,,131072,0,0,bedrock_mantle/ap-northeast-1/openai.gpt-oss-safeguard-20b
@@ -1717,6 +1716,7 @@ gpt-oss-safeguard-20b,openai,chat,bedrock_mantle,0.08,0.23,,,131072,0,0,bedrock_
 gpt-oss-safeguard-20b,openai,chat,bedrock_mantle,0.084,0.24,,,131072,0,0,bedrock_mantle/ap-southeast-3/openai.gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,bedrock_converse,0.11,0.31,,,131072,0,0,bedrock/eu-west-2/openai.gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,bedrock_mantle,0.11,0.31,,,131072,0,0,bedrock_mantle/eu-west-2/openai.gpt-oss-safeguard-20b
+gpt-oss-safeguard-20b,openai,chat,groq,0.17,0.36,0.09,,131072,0,0,groq/openai/gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,fireworks_ai,0.5,0.5,,,131072,0,0,fireworks_ai/accounts/fireworks/models/gpt-oss-safeguard-20b
 inkling-2-small,other,chat,cloudflare,0.3,1,0.1,,1048576,0,0,cloudflare/@cf/thinkingmachines/inkling-2-small
 inkling-2-small,other,chat,fireworks_ai,0.3,1,0.03,,1048576,0,0,fireworks_ai/accounts/fireworks/models/inkling-2-small
@@ -2216,7 +2216,7 @@ voxtral-small-24b-2507,mistral,chat,bedrock_mantle,0.12,0.35,,,32768,0,1,bedrock
 voxtral-small-24b-2507,mistral,chat,bedrock,0.16,0.47,,,32768,0,1,bedrock/eu-west-2/mistral.voxtral-small-24b-2507
 voxtral-small-24b-2507,mistral,chat,bedrock_mantle,0.16,0.47,,,32768,0,1,bedrock_mantle/eu-west-2/mistral.voxtral-small-24b-2507
 beam-1.0-501b-a23b,other,chat,wandb,0.3,1,0.04,,1049000,0,0,wandb/reflection/Beam-1.0-501B-A23B
-beam-1.0-501b-a23b,other,chat,together_ai,0.4,1.2,0.04,,1049000,0,0,together_ai/reflection/Beam-1.0-501B-A23B
+beam-1.0-501b-a23b,other,chat,together_ai,0.4,1.2,0.04,,1049000,0,1,together_ai/reflection/Beam-1.0-501B-A23B
 claude-3-opus,anthropic,chat,bedrock,15,75,1.5,18.75,200000,0,0,anthropic.claude-3-opus-20240229-v1:0
 claude-3-opus,anthropic,chat,vercel_ai_gateway,15,75,1.5,18.75,200000,0,0,vercel_ai_gateway/anthropic/claude-3-opus
 codestral-2501,mistral,chat,vertex_ai-mistral_models,0.2,0.6,,,256000,0,0,vertex_ai/codestral-2501
@@ -2545,7 +2545,7 @@ mistral-large-4,mistral,chat,mistral,0.7,2.1,0.07,,1048576,0,0,mistral/mistral-l
 mistral-medium-2505,mistral,chat,azure_ai,0.4,2,,,131072,0,1,azure_ai/mistral-medium-2505
 mistral-medium-2505,mistral,chat,watsonx,3,10,,,131072,0,0,watsonx/mistralai/mistral-medium-2505
 mistral-medium-3,mistral,chat,vertex_ai-mistral_models,0.4,2,,,262144,0,0,vertex_ai/mistral-medium-3
-mistral-medium-3,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,0,mistral/mistral-medium-3
+mistral-medium-3,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,1,mistral/mistral-medium-3
 mistral-medium-3-5,mistral,chat,azure_ai,1.5,7.5,,,262144,0,1,azure_ai/mistral-medium-3-5
 mistral-medium-3-5,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,1,mistral/mistral-medium-3-5
 mistral-small,mistral,chat,mistral,0.1,0.3,0.01,,262144,0,0,mistral/mistral-small
@@ -3353,9 +3353,9 @@ mistral-7b-instruct-v0p2,mistral,chat,fireworks_ai,0.2,0.2,,,32768,0,0,fireworks
 mistral-7b-v0.1,mistral,chat,replicate,0.05,0.25,,,4096,0,0,replicate/mistralai/mistral-7b-v0.1
 mistral-7b-v0.3,mistral,chat,llamagate,0.1,0.15,,,32768,0,0,llamagate/mistral-7b-v0.3
 mistral-7b-v0p2,mistral,chat,fireworks_ai,0.2,0.2,,,32768,0,0,fireworks_ai/accounts/fireworks/models/mistral-7b-v0p2
-mistral-code,mistral,chat,mistral,0.3,0.9,0.03,,128000,0,0,mistral/mistral-code-latest
+mistral-code,mistral,chat,mistral,0.3,0.9,0.03,,128000,0,1,mistral/mistral-code-latest
 mistral-code-agent,mistral,chat,mistral,0.4,2,0.04,,256000,0,0,mistral/mistral-code-agent-latest
-mistral-code-fim,mistral,chat,mistral,0.3,0.9,0.03,,128000,0,0,mistral/mistral-code-fim-latest
+mistral-code-fim,mistral,chat,mistral,0.3,0.9,0.03,,128000,0,1,mistral/mistral-code-fim-latest
 mistral-embed,mistral,chat,vercel_ai_gateway,0.1,0,,,,0,0,vercel_ai_gateway/mistral/mistral-embed
 mistral-large-2411,mistral,chat,vertex_ai-mistral_models,2,6,,,128000,0,0,vertex_ai/mistral-large-2411
 mistral-large-2411-001,mistral,chat,vertex_ai-mistral_models,2,6,,,128000,0,0,vertex_ai/mistral-large@2411-001
@@ -3364,7 +3364,7 @@ mistral-large-3-fp8,mistral,chat,fireworks_ai,1.2,1.2,,,256000,0,0,fireworks_ai/
 mistral-large-4-0,mistral,chat,mistral,0.7,2.1,0.07,,1048576,0,0,mistral/mistral-large-4-0
 mistral-large-instruct-2407,mistral,chat,ollama,0,0,,,65536,1,0,ollama/mistral-large-instruct-2407
 mistral-large2,mistral,chat,snowflake,2,6,,,128000,0,0,snowflake/mistral-large2
-mistral-medium,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,0,mistral/mistral-medium
+mistral-medium,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,1,mistral/mistral-medium
 mistral-medium-2604,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,1,mistral/mistral-medium-2604
 mistral-medium-3-001,mistral,chat,vertex_ai-mistral_models,0.4,2,,,128000,0,0,vertex_ai/mistral-medium-3@001
 mistral-medium-3.5-128b,mistral,chat,scaleway,1.5,7.5,,,256000,0,0,scaleway/mistralai/mistral-medium-3.5-128b
@@ -3378,9 +3378,9 @@ mistral-small-3-1-24b-instruct-2503,mistral,chat,watsonx,0.106,0.318,,,131072,0,
 mistral-small-3.1-24b-instruct,mistral,chat,cloudflare,0.351,0.555,,,128000,0,0,cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 mistral-small-4,mistral,chat,empiriolabs,0.15,0.6,,,262144,0,0,empiriolabs/mistral-small-4
 mistral-tiny,mistral,chat,mistral,0.25,0.25,0.025,,32000,0,0,mistral/mistral-tiny
-mistral-vibe-cli,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,0,mistral/mistral-vibe-cli-latest
+mistral-vibe-cli,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,1,mistral/mistral-vibe-cli-latest
 mistral-vibe-cli-fast,mistral,chat,mistral,0.15,0.6,0.015,,262144,0,0,mistral/mistral-vibe-cli-fast
-mistral-vibe-cli-with-tools,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,0,mistral/mistral-vibe-cli-with-tools
+mistral-vibe-cli-with-tools,mistral,chat,mistral,1.5,7.5,0.15,,262144,0,1,mistral/mistral-vibe-cli-with-tools
 mixtral-8x22b,mistral,chat,fireworks_ai,1.2,1.2,,,65536,0,0,fireworks_ai/accounts/fireworks/models/mixtral-8x22b
 mixtral-8x22b-instruct-hf,mistral,chat,fireworks_ai,1.2,1.2,,,65536,0,0,fireworks_ai/accounts/fireworks/models/mixtral-8x22b-instruct-hf
 mixtral-8x7b,mistral,chat,fireworks_ai,0.5,0.5,,,32768,0,0,fireworks_ai/accounts/fireworks/models/mixtral-8x7b
@@ -3405,7 +3405,7 @@ morph-glm53-744b,other,chat,morph,1.19,6,0.1955,,1048576,0,0,morph/morph-glm53-7
 morph-glm53flash,other,chat,morph,0.2,0.7,0.04,,1048576,0,0,morph/morph-glm53flash
 morph-kimik3,other,chat,morph,2.5,14,0.29,,1048576,0,0,morph/morph-kimik3
 morph-kimik3-fast,other,chat,morph,6,22.5,0.6,,1048576,0,0,morph/morph-kimik3-fast
-motif-3,other,chat,aiand,0.5,2,0.2,,262144,0,0,aiand/motif-technologies/motif-3
+motif-3,other,chat,aiand,0.5,2,0.2,,262144,0,1,aiand/motif-technologies/motif-3
 mt0-xxl,other,chat,watsonx,1.908,1.908,,,4096,0,0,watsonx/bigscience/mt0-xxl
 mt0-xxl-13b,other,chat,watsonx,1.908,1.908,,,4096,0,0,watsonx/bigscience/mt0-xxl-13b
 muse-spark-open-816b-a42b,other,chat,together_ai,1.25,4.25,0.15,,1048576,0,0,together_ai/meta-models/Muse-Spark-Open-816B-A42B
@@ -3838,7 +3838,7 @@ gemini-3.1-flash-tts-preview,google,audio_speech,vertex_ai,1,20,,,8192,0,0,verte
 gemini-3.5-live-translate-preview,google,realtime,gemini,3.5,21,,,131072,0,0,gemini/gemini-3.5-live-translate-preview
 gemini-3.5-live-translate-preview,google,realtime,vertex_ai,3.5,21,,,131072,0,0,vertex_ai/gemini-3.5-live-translate-preview
 gemini-3.5-transcribe,google,audio_transcription,gemini,2,12,,,98304,0,0,gemini/gemini-3.5-transcribe
-gemini-3.5-transcribe,google,audio_transcription,vertex_ai,,12,,,98304,0,0,vertex_ai/gemini-3.5-transcribe
+gemini-3.5-transcribe,google,audio_transcription,vertex_ai,2,12,,,98304,0,0,vertex_ai/gemini-3.5-transcribe
 gemini-3.5-transcribe-live,google,audio_transcription,gemini,3.5,21,,,131072,0,0,gemini/gemini-3.5-transcribe-live
 gemini-3.5-transcribe-live,google,audio_transcription,vertex_ai,,21,,,131072,0,0,vertex_ai/gemini-3.5-transcribe-live
 gemini-3.8-live,google,realtime,gemini,0.75,4.5,,,131072,0,0,gemini-3.8-live
@@ -3921,7 +3921,7 @@ cohere-rerank-v4.0-pro,other,rerank,azure_ai,0,0,,,32768,1,1,azure_ai/cohere-rer
 cohere-rerank-v5-fast,other,rerank,azure_ai,0.02,0,,,32768,0,1,azure_ai/cohere-rerank-v5-fast
 cohere-rerank-v5-pro,other,rerank,azure_ai,0.05,0,,,32768,0,1,azure_ai/cohere-rerank-v5-pro
 d1,other,evaluation,openrouter,0.02,0,,,65536,0,0,openrouter/liquid/d1
-dall-e-2,openai,image_generation,azure,,0,,,,0,0,azure/standard/1024-x-1024/dall-e-2
+dall-e-2,openai,image_generation,azure,,0,,,,0,1,azure/standard/1024-x-1024/dall-e-2
 dall-e-3,openai,image_generation,azure,,0,,,,0,0,azure/hd/1024-x-1024/dall-e-3
 decision,other,evaluation,parallel_ai,0,0,,,32000,1,0,parallel_ai/decision
 deepseek-ocr-maas,deepseek,ocr,vertex_ai,0.3,1.2,,,,0,1,vertex_ai/deepseek-ai/deepseek-ocr-maas
