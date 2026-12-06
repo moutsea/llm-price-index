@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05 15:33 UTC",
+  "generated_at": "2026-12-06 15:36 UTC",
   "stats": {
-    "raw_entries": 7338,
+    "raw_entries": 7342,
     "price_points": 4138,
     "models": 1718,
     "chat_models": 1423,
@@ -12,7 +12,7 @@
     "max_spread": 40.8,
     "free_models": 135,
     "priced_models": 1718,
-    "generated_at": "2026-12-05 15:33 UTC"
+    "generated_at": "2026-12-06 15:36 UTC"
   },
   "source": {
     "name": "LiteLLM model_prices_and_context_window.json",
