@@ -3666,6 +3666,7 @@ summarize,other,chat,scaledown,0.05,0,,,,0,0,scaledown/summarize
 swe-1.6,other,chat,cognition,0.5,2.5,0.2,,,0,0,cognition/swe-1.6
 swe-1.7,other,chat,cognition,0.5,2.5,0.2,,,0,0,cognition/swe-1.7
 swe-1.7-lightning,other,chat,cognition,2.5,12.5,1,,,0,0,cognition/swe-1.7-lightning
+system.ai.amazon-ergo-1-0,other,chat,databricks,0,0,0,0,868928,1,0,databricks/system.ai.amazon-ergo-1-0
 system.ai.claude-fable-5-2,other,chat,databricks,8.00002,40,0.19999,9.99999,1000000,0,0,databricks/system.ai.claude-fable-5-2
 system.ai.gemini-4-carbon,other,chat,databricks,5.00003,25,0.24997,5.00003,1048576,0,0,databricks/system.ai.gemini-4-carbon
 system.ai.gemini-4-hydrogen,other,chat,databricks,1.87502,9.37503,0.09373,1.87502,1048576,0,0,databricks/system.ai.gemini-4-hydrogen
@@ -3972,6 +3973,7 @@ gemini-4-live,google,realtime,gemini,0.75,4.5,,,131072,0,0,gemini/gemini-4-live
 gemini-decision-1,google,decisions,gemini,0.1,0,,,262144,0,0,gemini/gemini-decision-1
 gemini-flash-experimental,google,embedding,vertex_ai-language-models,0,0,,,1000000,1,0,gemini-flash-experimental
 gemini-live-2.5-flash-native-audio,google,realtime,vertex_ai-language-models,0.5,2,,,131072,0,1,gemini-live-2.5-flash-native-audio
+gemini-nano-banana-3,google,image_generation,gemini,1.5,7.5,,,131072,0,0,gemini/gemini-nano-banana-3
 gigaembeddings-3b-2025-09,other,embedding,gigachat,0,0,,,4096,1,0,gigachat/GigaEmbeddings-3B-2025-09
 gpt-4o-realtime-preview,openai,realtime,azure,5,20,2.5,,16000,0,0,azure/gpt-4o-realtime-preview-2024-12-17
 gpt-4o-realtime-preview,openai,realtime,azure,5.5,22,2.75,,16000,0,0,azure/eu/gpt-4o-realtime-preview-2024-12-17
