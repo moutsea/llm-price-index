@@ -13,6 +13,7 @@ glm-5.3,zhipu,chat,bigmodel,1.14286,4,0.285714,,1310720,0,0,bigmodel/glm-5.3
 glm-5.3,zhipu,chat,kyma,1.178,3.702,,,1310720,0,0,kyma/glm-5.3
 glm-5.3,zhipu,chat,resetdata,1.189,3.736,0.1757,,1310720,0,0,resetdata/zai/glm-5.3
 glm-5.3,zhipu,chat,friendliai,1.26,3.96,0.234,,1310720,0,0,friendliai/zai-org/GLM-5.3
+glm-5.3,zhipu,chat,together_ai,1.26,3.96,0.234,,1310720,0,0,together_ai/zai-org/GLM-5.3
 glm-5.3,zhipu,chat,baseten,1.4,4.4,0.14,,1310720,0,0,baseten/zai-org/GLM-5.3
 glm-5.3,zhipu,chat,dashscope,1.4,4.4,0.28,,1310720,0,0,dashscope/glm-5.3
 glm-5.3,zhipu,chat,databricks,1.4,4.39999,0.25998,1.4,1310720,0,0,databricks/databricks-glm-5-3
@@ -28,7 +29,6 @@ glm-5.3,zhipu,chat,perplexity_orchestrator,1.4,4.4,0.26,,1310720,0,0,perplexity_
 glm-5.3,zhipu,chat,qwencloud,1.4,4.4,0.28,,1310720,0,0,qwencloud/glm-5.3
 glm-5.3,zhipu,chat,streamlake,1.4,4.4,0.26,,1310720,0,0,streamlake/GLM-5.3
 glm-5.3,zhipu,chat,tencent,1.4,4.4,0.26,0,1310720,0,0,tencent/glm-5.3
-glm-5.3,zhipu,chat,together_ai,1.4,4.4,0.26,,1310720,0,0,together_ai/zai-org/GLM-5.3
 glm-5.3,zhipu,chat,zai,1.4,4.4,0.26,0,1310720,0,0,zai/glm-5.3
 glm-5.3,zhipu,chat,bedrock_converse,1.68,5.28,0.312,2.1,1310720,0,0,global.zai.glm-5.3
 glm-5.3,zhipu,chat,inferenceapis,1.82,5.72,0.34,,1310720,0,0,inferenceapis/glm-5.3
@@ -770,7 +770,7 @@ deepseek-v3.1,deepseek,chat,deepinfra,0.25,0.95,0.13,,163840,0,0,deepinfra/deeps
 deepseek-v3.1,deepseek,chat,gmi,0.27,1,,,163840,0,0,gmi/deepseek-ai/DeepSeek-V3.1
 deepseek-v3.1,deepseek,chat,novita,0.27,1,0.135,,163840,0,0,novita/deepseek/deepseek-v3.1
 deepseek-v3.1,deepseek,chat,baseten,0.5,1.5,,,163840,0,1,baseten/deepseek-ai/DeepSeek-V3.1
-deepseek-v3.1,deepseek,chat,wandb,0.5,1.5,0.2,,163840,0,0,wandb/deepseek-ai/DeepSeek-V3.1
+deepseek-v3.1,deepseek,chat,wandb,0.5,1.5,0.2,,163840,0,1,wandb/deepseek-ai/DeepSeek-V3.1
 deepseek-v3.1,deepseek,chat,streamlake,0.571,1.714,0.229,,163840,0,0,streamlake/deepseek-v3.1
 deepseek-v3.1,deepseek,chat,together_ai,0.6,1.7,,,163840,0,1,together_ai/deepseek-ai/DeepSeek-V3.1
 deepseek-v3.1,deepseek,chat,replicate,0.672,2.016,,,163840,0,0,replicate/deepseek-ai/deepseek-v3.1
@@ -2171,7 +2171,7 @@ nemotron-super-3-120b,nvidia,chat,bedrock_mantle,0.18,0.78,,,256000,0,0,bedrock_
 nemotron-super-3-120b,nvidia,chat,bedrock,0.23,1.01,,,256000,0,0,bedrock/eu-west-2/nvidia.nemotron-super-3-120b
 nemotron-super-3-120b,nvidia,chat,bedrock_mantle,0.23,1.01,,,256000,0,0,bedrock_mantle/eu-west-2/nvidia.nemotron-super-3-120b
 nvidia-nemotron-3-ultra-550b-a55b,other,chat,deepinfra,0.5,2.2,0.1,,262144,0,0,deepinfra/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B
-nvidia-nemotron-3-ultra-550b-a55b,other,chat,wandb,0.5,2.15,0.1,,262144,0,0,wandb/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B
+nvidia-nemotron-3-ultra-550b-a55b,other,chat,wandb,0.5,2.15,0.1,,262144,0,1,wandb/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B
 nvidia-nemotron-3-ultra-550b-a55b,other,chat,baseten,0.6,2.4,0.12,,262144,0,0,baseten/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B
 nvidia-nemotron-3.5-super-vl,other,chat,deepinfra,0.15,0.5,0.02,,262144,0,0,deepinfra/nvidia/NVIDIA-Nemotron-3.5-Super-VL
 nvidia-nemotron-3.5-super-vl,other,chat,together_ai,0.15,0.5,0.02,,262144,0,0,together_ai/nvidia/NVIDIA-Nemotron-3.5-Super-VL
@@ -2918,11 +2918,14 @@ deepseek-v4.1-flash-maas,deepseek,chat,vertex_ai-deepseek_models,0.3,1.2,0.03,,1
 deepseek-v4p1-flash,deepseek,chat,fireworks_ai,0.3,1.2,0.006,,1048576,0,0,fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash
 deepseek-v4p1-flash-1017,deepseek,chat,fireworks_ai,0.3,1.2,0.006,,1048576,0,0,fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017
 deepseek-v4p1-flash-1017-flex,deepseek,chat,fireworks_ai,0.15,0.6,0.003,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex
+deepseek-v4p1-flash-1017-flex-spot,deepseek,chat,fireworks_ai,0.075,0.3,0.0015,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot
 deepseek-v4p1-flash-1017-spot,deepseek,chat,fireworks_ai,0.15,0.6,0.003,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot
 deepseek-v4p1-flash-1017-ultrafast,deepseek,chat,fireworks_ai,1.2,4.8,0.024,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast
 deepseek-v4p1-flash-1017-us,deepseek,chat,fireworks_ai,0.45,1.8,0.009,,1048576,0,0,fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us
+deepseek-v4p1-flash-1017-us-spot,deepseek,chat,fireworks_ai,0.225,0.9,0.0045,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot
 deepseek-v4p1-flash-spot,deepseek,chat,fireworks_ai,0.15,0.6,0.003,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot
 deepseek-v4p1-flash-us,deepseek,chat,fireworks_ai,0.45,1.8,0.009,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us
+deepseek-v4p1-flash-us-spot,deepseek,chat,fireworks_ai,0.225,0.9,0.0045,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot
 deepseek_v3,deepseek,chat,novita,0.89,0.89,,,64000,0,0,novita/deepseek/deepseek_v3
 deepseekv4.1-flash-1017,deepseek,chat,sarvam,0.148936,0.585106,0.00266,,1048576,0,0,sarvam/deepseekv4.1-flash-1017
 deepseekv4.1-flash-1017-interactive,deepseek,chat,sarvam,0.265957,1.11702,0.005319,,1048576,0,0,sarvam/deepseekv4.1-flash-1017-interactive
@@ -2946,6 +2949,7 @@ doubao-seed-2-1-turbo,other,chat,aihubmix,0.46475,2.32375,0.09295,,256000,0,0,ai
 doubao-seed-2-1-turbo-260628,other,chat,volcengine,0.43125,2.15625,0.08625,,256000,0,0,volcengine/doubao-seed-2-1-turbo-260628
 embed-v4.0,other,chat,vercel_ai_gateway,0.12,0,,,,0,0,vercel_ai_gateway/cohere/embed-v4.0
 ember-1,other,chat,fireworks_ai,3,15,0.3,,1048576,0,0,fireworks_ai/accounts/fireworks/models/ember-1
+ember-1-spot,other,chat,fireworks_ai,1.5,7.5,0.15,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/ember-1-spot
 ernie-4.5-21b-a3b,other,chat,novita,0.07,0.28,,,120000,0,0,novita/baidu/ernie-4.5-21B-a3b
 ernie-4.5-21b-a3b-thinking,other,chat,novita,0.07,0.28,,,131072,0,0,novita/baidu/ernie-4.5-21B-a3b-thinking
 ernie-4.5-300b-a47b-paddle,other,chat,novita,0.28,1.1,,,123000,0,0,novita/baidu/ernie-4.5-300b-a47b-paddle
@@ -3082,11 +3086,15 @@ glm-5p3,zhipu,chat,fireworks_ai,1.4,4.4,0.26,,1048576,0,0,fireworks_ai/accounts/
 glm-5p3-fast,zhipu,chat,fireworks_ai,2.1,6.6,0.39,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-fast
 glm-5p3-flash,zhipu,chat,fireworks_ai,0.15,0.5,0.03,,1048576,0,0,fireworks_ai/accounts/fireworks/models/glm-5p3-flash
 glm-5p3-flash-flex,zhipu,chat,fireworks_ai,0.075,0.25,0.015,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex
+glm-5p3-flash-flex-spot,zhipu,chat,fireworks_ai,0.0375,0.125,0.0075,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot
+glm-5p3-flash-spot,zhipu,chat,fireworks_ai,0.075,0.25,0.015,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot
 glm-5p3-flash-us,zhipu,chat,fireworks_ai,0.225,0.75,0.045,,1048576,0,1,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us
+glm-5p3-flash-us-spot,zhipu,chat,fireworks_ai,0.1125,0.375,0.0225,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot
 glm-5p3-flex,zhipu,chat,fireworks_ai,0.7,2.2,0.13,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flex
 glm-5p3-flex-spot,zhipu,chat,fireworks_ai,0.35,1.1,0.065,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot
 glm-5p3-spot,zhipu,chat,fireworks_ai,0.7,2.2,0.13,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-spot
 glm-5p3-us,zhipu,chat,fireworks_ai,2.1,6.6,0.39,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-us
+glm-5p3-us-spot,zhipu,chat,fireworks_ai,1.05,3.3,0.195,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-us-spot
 glm-fast,zhipu,chat,fireworks_ai,2.1,6.6,0.39,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-fast-latest
 glm-flash,zhipu,chat,fireworks_ai,0.15,0.5,0.03,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-flash-latest
 glm5.3,zhipu,chat,sarvam,1.34043,4.14894,0.212766,,1048576,0,0,sarvam/glm5.3
@@ -3198,7 +3206,9 @@ hermes3-70b,other,chat,lambda_ai,0.12,0.3,,,131072,0,0,lambda_ai/hermes3-70b
 hermes3-8b,other,chat,lambda_ai,0.025,0.04,,,131072,0,0,lambda_ai/hermes3-8b
 hunyuanocr,tencent,chat,gmi,0.5,0.5,,,32768,0,0,gmi/tencent/HunyuanOCR
 hy3-preview,other,chat,gmi,0.18,0.6,0.06,,262144,0,0,gmi/tencent/hy3-preview
+hy4-flash-spot,other,chat,fireworks_ai,0.035,0.1405,0.0015,,524288,0,0,fireworks_ai/accounts/fireworks/routers/hy4-flash-spot
 inkling-2-mini,other,chat,fireworks_ai,0.15,0.5,0.015,,1048576,0,0,fireworks_ai/accounts/fireworks/models/inkling-2-mini
+inkling-2-mini-spot,other,chat,fireworks_ai,0.075,0.25,0.0075,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot
 internlm2_5-20b-chat,other,chat,ollama,0,0,,,32768,1,0,ollama/internlm2_5-20b-chat
 internvl3-38b,other,chat,fireworks_ai,0.9,0.9,,,16384,0,0,fireworks_ai/accounts/fireworks/models/internvl3-38b
 internvl3-78b,other,chat,fireworks_ai,0.9,0.9,,,16384,0,0,fireworks_ai/accounts/fireworks/models/internvl3-78b
@@ -3231,13 +3241,16 @@ kimi-k2p6,moonshot,chat,fireworks_ai,0.95,4,0.16,,262144,0,1,fireworks_ai/accoun
 kimi-k2p6-fast,moonshot,chat,fireworks_ai,2,8,0.3,,262144,0,1,fireworks_ai/kimi-k2p6-fast
 kimi-k2p7-code,moonshot,chat,fireworks_ai,0.95,4,0.19,,262144,0,1,fireworks_ai/accounts/fireworks/models/kimi-k2p7-code
 kimi-k2p7-code-fast,moonshot,chat,fireworks_ai,1.9,8,0.38,,262144,0,1,fireworks_ai/kimi-k2p7-code-fast
-kimi-k3-1-pro-fast,moonshot,chat,databricks,1.99997,9.99999,0.19999,1.99997,1048576,0,0,databricks/databricks-kimi-k3-1-pro-fast
+kimi-k3-1-pro-fast,moonshot,chat,databricks,3.99994,20,0.39998,3.99994,1048576,0,0,databricks/databricks-kimi-k3-1-pro-fast
 kimi-k3-fast,moonshot,chat,fireworks_ai,4.5,22.5,0.45,,1048576,0,0,fireworks_ai/kimi-k3-fast
 kimi-k3-spot,moonshot,chat,fireworks_ai,1.5,7.5,0.15,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/kimi-k3-spot
 kimi-k3-us,moonshot,chat,fireworks_ai,4.5,22.5,0.45,,1048576,0,0,fireworks_ai/kimi-k3-us
+kimi-k3-us-spot,moonshot,chat,fireworks_ai,2.25,11.25,0.225,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/kimi-k3-us-spot
 kimi-k3p1-pro,moonshot,chat,fireworks_ai,2,10,0.2,,1048576,0,0,fireworks_ai/accounts/fireworks/models/kimi-k3p1-pro
+kimi-k3p1-pro-spot,moonshot,chat,fireworks_ai,1,5,0.1,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot
 kimi-k3p1-pro-ultrafast,moonshot,chat,fireworks_ai,5,25,0.5,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-ultrafast
 kimi-k3p1-pro-us,moonshot,chat,fireworks_ai,2.5,12.5,0.25,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us
+kimi-k3p1-pro-us-spot,moonshot,chat,fireworks_ai,1.25,6.25,0.125,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot
 l3-70b-euryale-v2.1,other,chat,novita,1.48,1.48,,,8192,0,0,novita/sao10k/l3-70b-euryale-v2.1
 l3-8b-lunaris,other,chat,novita,0.05,0.05,,,8192,0,0,novita/sao10k/l3-8b-lunaris
 l3-8b-lunaris-v1-turbo,other,chat,deepinfra,0.04,0.05,,,8192,0,0,deepinfra/Sao10K/L3-8B-Lunaris-v1-Turbo
@@ -3476,6 +3489,7 @@ mt0-xxl,other,chat,watsonx,1.908,1.908,,,4096,0,0,watsonx/bigscience/mt0-xxl
 mt0-xxl-13b,other,chat,watsonx,1.908,1.908,,,4096,0,0,watsonx/bigscience/mt0-xxl-13b
 muse-ember-1.1,other,chat,meta,0,0,0,,1048576,1,0,meta/muse-ember-1.1
 muse-spark-open-816b-a42b,other,chat,together_ai,1.25,4.25,0.15,,1048576,0,0,together_ai/meta-models/Muse-Spark-Open-816B-A42B
+muse-spark-open-spot,other,chat,fireworks_ai,0.625,2.125,0.075,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/muse-spark-open-spot
 muse-wonder,other,chat,kyma,5.4,27,,,1048576,0,0,kyma/muse-wonder
 nemotron-120b-a12b,nvidia,chat,baseten,0.3,0.75,,,,0,1,baseten/nvidia/Nemotron-120B-A12B
 nemotron-3-120b-a12b,nvidia,chat,cloudflare,0.5,1.5,,,256000,0,0,cloudflare/@cf/nvidia/nemotron-3-120b-a12b
@@ -3483,11 +3497,13 @@ nemotron-3-nano-omni,nvidia,chat,nebius,0.06,0.24,,,262144,0,0,nebius/nvidia/Nem
 nemotron-3-super-120b-a12b,nvidia,chat,nebius,0.3,0.9,0.06,,262144,0,0,nebius/nvidia/nemotron-3-super-120b-a12b
 nemotron-3-ultra-550b,nvidia,chat,kyma,0.675,3.375,0.135,,1000000,0,0,kyma/nemotron-3-ultra-550b
 nemotron-3-ultra-nvfp4,nvidia,chat,fireworks_ai,0.6,2.4,0.12,,262144,0,1,fireworks_ai/nemotron-3-ultra-nvfp4
+nemotron-3-ultra-nvfp4-spot,nvidia,chat,fireworks_ai,0.3,1.2,0.06,,262144,0,0,fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot
 nemotron-3.5-lightning-30b-a3b,nvidia,chat,perplexity,0.0115,0.17,0.00115,,,0,0,perplexity/perplexity/nemotron-3.5-lightning-30b-a3b
 nemotron-3.5-super-120b-a12b,nvidia,chat,perplexity,0.2,0.5,0.04,,,0,0,perplexity/perplexity/nemotron-3.5-super-120b-a12b
 nemotron-3_5-lightning,nvidia,chat,nebius,0.06,0.24,0.03,,1048576,0,0,nebius/nvidia/Nemotron-3_5-Lightning
 nemotron-content-safety-3.5,nvidia,chat,deepinfra,0.2,0.2,,,131072,0,0,deepinfra/nvidia/Nemotron-Content-Safety-3.5
 nemotron-lightning-3p5-30b-a3b,nvidia,chat,fireworks_ai,0.05,0.2,0.01,,262144,0,1,fireworks_ai/nemotron-lightning-3p5-30b-a3b
+nemotron-lightning-3p5-30b-a3b-spot,nvidia,chat,fireworks_ai,0.025,0.1,0.005,,262144,0,0,fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot
 nemotron-nano-v2-12b-vl,nvidia,chat,fireworks_ai,0.1,0.1,,,131072,0,0,fireworks_ai/accounts/fireworks/models/nemotron-nano-v2-12b-vl
 north-mini-code-1.0,other,chat,cohere_chat,0,0,,,256000,1,0,north-mini-code-1.0
 north-small-translate-1.0,other,chat,cohere_chat,0,0,,,16000,1,0,north-small-translate-1.0
@@ -3699,6 +3715,7 @@ qwen3.8-27b-instant,alibaba,chat,lyceum,0.4,2.4,0.1,,262144,0,0,lyceum/qwen/qwen
 qwen35-122b-a10b,alibaba,chat,databricks,0.22001,2.20003,0.22001,0.22001,262144,0,0,databricks/databricks-qwen35-122b-a10b
 qwen3p7-plus,alibaba,chat,fireworks_ai,0.4,1.6,0.08,,262144,0,0,fireworks_ai/qwen3p7-plus
 qwen3p8-max,alibaba,chat,fireworks_ai,2,6,0.25,,262144,0,0,fireworks_ai/qwen3p8-max
+qwen4-max-spot,alibaba,chat,fireworks_ai,0.75,2.25,0.0375,,262144,0,0,fireworks_ai/accounts/fireworks/routers/qwen4-max-spot
 r1,other,chat,bedrock_converse,1.35,5.4,,,128000,0,1,us.deepseek.r1-v1:0
 r1v4-lite,other,chat,novita,0.2,0.6,,,262144,0,0,novita/skywork/r1v4-lite
 rnj-1-instruct,other,chat,together_ai,0.15,0.15,,,,0,1,together_ai/essentialai/rnj-1-instruct
@@ -4042,6 +4059,8 @@ gemini-decision-1,google,decisions,gemini,0.1,0,,,262144,0,0,gemini/gemini-decis
 gemini-flash-experimental,google,embedding,vertex_ai-language-models,0,0,,,1000000,1,0,gemini-flash-experimental
 gemini-live-2.5-flash-native-audio,google,realtime,vertex_ai-language-models,0.5,2,,,131072,0,1,gemini-live-2.5-flash-native-audio
 gemini-robotics-er-2-streaming-preview (realtime),google,realtime,vertex_ai,1,5,,,131072,0,0,vertex_ai/gemini-robotics-er-2-streaming-preview
+gemini-transcribe-1,google,audio_transcription,gemini,1.25,7.5,,,1048576,0,0,gemini/gemini-transcribe-1
+gemini-transcribe-live-1,google,audio_transcription,gemini,2.5,15,,,32768,0,0,gemini/gemini-transcribe-live-1
 gigaembeddings-3b-2025-09,other,embedding,gigachat,0,0,,,4096,1,0,gigachat/GigaEmbeddings-3B-2025-09
 gpt-4o-realtime-preview,openai,realtime,azure,5,20,2.5,,16000,0,0,azure/gpt-4o-realtime-preview-2024-12-17
 gpt-4o-realtime-preview,openai,realtime,azure,5.5,22,2.75,,16000,0,0,azure/eu/gpt-4o-realtime-preview-2024-12-17
