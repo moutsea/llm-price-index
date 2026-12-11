@@ -2406,6 +2406,9 @@ gpt-5.3-chat,openai,chat,azure,1.925,15.4,0.1925,,128000,0,1,azure/us/gpt-5.3-ch
 gpt-5.6,openai,chat,azure,4,20,0.4,5,922000,0,0,azure/gpt-5.6
 gpt-5.6,openai,chat,azure,4.4,22,0.44,5.5,922000,0,0,azure/us/gpt-5.6
 gpt-5.6,openai,chat,openai,5,30,0.5,6.25,922000,0,0,gpt-5.6
+gpt-6.3-astra,openai,chat,bedrock_converse,8,40,0.4,10,922000,0,0,global.openai.gpt-6.3-astra
+gpt-6.3-astra,openai,chat,openai,8,40,0.4,10,922000,0,0,gpt-6.3-astra
+gpt-6.3-astra,openai,chat,bedrock_converse,8.8,44,0.44,11,922000,0,0,us.openai.gpt-6.3-astra
 gpt-audio,openai,chat,azure,2.5,10,,,128000,0,1,azure/gpt-audio
 gpt-audio,openai,chat,openai,2.5,10,,,128000,0,1,gpt-audio
 gpt-audio-1.5,openai,chat,azure,2.5,10,,,128000,0,1,azure/gpt-audio-1.5
@@ -2910,6 +2913,7 @@ deepseek-v4-pro:variant1,deepseek,chat,empiriolabs,2.4,4.8,,,1000000,0,0,empirio
 deepseek-v4-pro:variant2,deepseek,chat,empiriolabs,1.65,3.301,0.138,,1000000,0,0,empiriolabs/deepseek-v4-pro:variant2
 deepseek-v4-pro:variant3,deepseek,chat,empiriolabs,2.4,4.8,,,1000000,0,0,empiriolabs/deepseek-v4-pro:variant3
 deepseek-v4.1-flash-1017-maas,deepseek,chat,vertex_ai-deepseek_models,0.3,1.2,0.006,,1048576,0,0,vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas
+deepseek-v4.1-flash-1017-spot,deepseek,chat,together_ai,0.2,0.8,0.004,,1048576,0,0,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot
 deepseek-v4.1-flash-260910,deepseek,chat,streamlake,0.3,1.2,0.006,,1048568,0,0,streamlake/deepseek-v4.1-flash-260910
 deepseek-v4.1-flash-abliterated,deepseek,chat,refuseless,0.14,0.5,0.035,,1048576,0,0,refuseless/deepseek-v4.1-flash-abliterated
 deepseek-v4.1-flash-f2,deepseek,chat,wally,0.3,1.2,0.006,,1048576,0,0,wally/deepseek-v4.1-flash-f2
