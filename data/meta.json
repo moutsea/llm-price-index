@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11 23:22 UTC",
+  "generated_at": "2026-12-12 22:04 UTC",
   "stats": {
-    "raw_entries": 7500,
-    "price_points": 4231,
-    "models": 1747,
-    "chat_models": 1448,
+    "raw_entries": 7502,
+    "price_points": 4232,
+    "models": 1748,
+    "chat_models": 1449,
     "providers": 128,
-    "multi_provider": 448,
+    "multi_provider": 449,
     "comparable": 272,
     "median_spread": 1.6,
     "max_spread": 40.8,
-    "free_models": 138,
-    "priced_models": 1747,
-    "generated_at": "2026-12-11 23:22 UTC"
+    "free_models": 137,
+    "priced_models": 1748,
+    "generated_at": "2026-12-12 22:04 UTC"
   },
   "source": {
     "name": "LiteLLM model_prices_and_context_window.json",
