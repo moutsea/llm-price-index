@@ -2638,9 +2638,9 @@ morph-v3-large,other,chat,morph,0.9,1.9,,,32768,0,0,morph/morph-v3-large
 morph-v3-large,other,chat,vercel_ai_gateway,0.9,1.9,,,32768,0,0,vercel_ai_gateway/morph/morph-v3-large
 muse-ember-1.0,other,chat,meta,0.1,0.5,0.004,,1048576,0,0,meta/muse-ember-1.0
 muse-ember-1.0,other,chat,vertex_ai,0.1,0.5,0.004,,1048576,0,0,vertex_ai/meta/muse-ember-1.0
-muse-spark-1.2-contributor,other,chat,meta,0.1,0.2,0.002,,1048576,0,0,meta/muse-spark-1.2-contributor
+muse-spark-1.2-contributor,other,chat,meta,0.1,0.2,0.002,,1048576,0,1,meta/muse-spark-1.2-contributor
 muse-spark-1.2-contributor,other,chat,opencode_go,0.1,0.2,0.002,,1048576,0,0,opencode_go/muse-spark-1.2-contributor
-muse-spark-1.3-contributor,other,chat,meta,0.1,0.2,0.002,,1048576,0,0,meta/muse-spark-1.3-contributor
+muse-spark-1.3-contributor,other,chat,meta,0.1,0.2,0.002,,1048576,0,1,meta/muse-spark-1.3-contributor
 muse-spark-1.3-contributor,other,chat,opencode_go,0.1,0.2,0.002,,1048576,0,0,opencode_go/muse-spark-1.3-contributor
 muse-wonder-1.0,other,chat,meta,4,20,0.2,,1048576,0,0,meta/muse-wonder-1.0
 muse-wonder-1.0,other,chat,vertex_ai,4,20,0.2,,1048576,0,0,vertex_ai/meta/muse-wonder-1.0
@@ -3938,6 +3938,10 @@ gemini-nano-banana-2.1,google,image_generation,gemini,1.5,7.5,,,131072,0,0,gemin
 gemini-nano-banana-2.1,google,image_generation,vertex_ai-language-models,1.5,7.5,0.15,,131072,0,0,gemini-nano-banana-2.1
 gemini-nano-banana-3,google,image_generation,gemini,1.5,7.5,,,131072,0,0,gemini/gemini-nano-banana-3
 gemini-nano-banana-3,google,image_generation,vertex_ai-language-models,1.5,7.5,0.15,,131072,0,0,gemini-nano-banana-3
+gemini-transcribe-1,google,audio_transcription,gemini,1.25,7.5,,,1048576,0,0,gemini/gemini-transcribe-1
+gemini-transcribe-1,google,audio_transcription,vertex_ai,1.25,7.5,,,1048576,0,0,vertex_ai/gemini-transcribe-1
+gemini-transcribe-live-1,google,audio_transcription,gemini,2.5,15,,,32768,0,0,gemini/gemini-transcribe-live-1
+gemini-transcribe-live-1,google,audio_transcription,vertex_ai,2.5,15,,,32768,0,0,vertex_ai/gemini-transcribe-live-1
 gpt-4o-mini-realtime-preview,openai,realtime,azure,0.6,2.4,0.3,,128000,0,0,azure/gpt-4o-mini-realtime-preview-2024-12-17
 gpt-4o-mini-realtime-preview,openai,realtime,openai,0.6,2.4,0.3,,128000,0,1,gpt-4o-mini-realtime-preview-2024-12-17
 gpt-4o-mini-realtime-preview,openai,realtime,azure,0.66,2.64,0.33,,128000,0,0,azure/eu/gpt-4o-mini-realtime-preview-2024-12-17
@@ -4064,8 +4068,6 @@ gemini-decision-1,google,decisions,gemini,0.1,0,,,262144,0,0,gemini/gemini-decis
 gemini-flash-experimental,google,embedding,vertex_ai-language-models,0,0,,,1000000,1,0,gemini-flash-experimental
 gemini-live-2.5-flash-native-audio,google,realtime,vertex_ai-language-models,0.5,2,,,131072,0,1,gemini-live-2.5-flash-native-audio
 gemini-robotics-er-2-streaming-preview (realtime),google,realtime,vertex_ai,1,5,,,131072,0,0,vertex_ai/gemini-robotics-er-2-streaming-preview
-gemini-transcribe-1,google,audio_transcription,gemini,1.25,7.5,,,1048576,0,0,gemini/gemini-transcribe-1
-gemini-transcribe-live-1,google,audio_transcription,gemini,2.5,15,,,32768,0,0,gemini/gemini-transcribe-live-1
 gigaembeddings-3b-2025-09,other,embedding,gigachat,0,0,,,4096,1,0,gigachat/GigaEmbeddings-3B-2025-09
 gpt-4o-realtime-preview,openai,realtime,azure,5,20,2.5,,16000,0,0,azure/gpt-4o-realtime-preview-2024-12-17
 gpt-4o-realtime-preview,openai,realtime,azure,5.5,22,2.75,,16000,0,0,azure/eu/gpt-4o-realtime-preview-2024-12-17
