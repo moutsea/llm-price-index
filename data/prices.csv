@@ -65,7 +65,7 @@ glm-5.3-flash,zhipu,chat,clf_ai_gateway,0.06,0.2,0.012,,1310720,0,0,clf_ai_gatew
 glm-5.3-flash,zhipu,chat,empiriolabs,0.075,0.25,,,1310720,0,0,empiriolabs/glm-5-3-flash
 glm-5.3-flash,zhipu,chat,gmi,0.075,0.25,0.015,,1310720,0,0,gmi/zai-org/GLM-5.3-Flash
 glm-5.3-flash,zhipu,chat,zerogpu,0.1,0.35,0.015,,1310720,0,0,zerogpu/glm-5.3-flash
-glm-5.3-flash,zhipu,chat,sail,0.11,0.35,0.02,,1310720,0,0,sail/zai-org/GLM-5.3-Flash
+glm-5.3-flash,zhipu,chat,sail,0.11,0.5,0.02,,1310720,0,0,sail/zai-org/GLM-5.3-Flash
 glm-5.3-flash,zhipu,chat,tencent,0.11116,0.38907,0.03196,0,1310720,0,0,tencent/ap-guangzhou/glm-5.3-flash
 glm-5.3-flash,zhipu,chat,aihubmix,0.11268,0.39438,0.02817,,1310720,0,0,aihubmix/glm-5.3-flash
 glm-5.3-flash,zhipu,chat,bigmodel,0.114286,0.4,0.032857,,1310720,0,0,bigmodel/glm-5.3-flash
@@ -123,7 +123,7 @@ gpt-oss-120b,openai,chat,groq,0.33,0.71,0.165,,131072,0,0,groq/openai/gpt-oss-12
 gpt-oss-120b,openai,chat,cerebras,0.35,0.75,,,131072,0,0,cerebras/gpt-oss-120b
 gpt-oss-120b,openai,chat,cloudflare,0.35,0.75,,,131072,0,0,cloudflare/@cf/openai/gpt-oss-120b
 gpt-oss-120b,openai,chat,crusoe,0.8,0.8,,,131072,0,0,crusoe/openai/gpt-oss-120b
-kimi-k3,moonshot,chat,sail,2.5,12.5,0.25,,1048576,0,0,sail/moonshotai/Kimi-K3
+kimi-k3,moonshot,chat,sail,1.5,10,0.2,,1048576,0,0,sail/moonshotai/Kimi-K3
 kimi-k3,moonshot,chat,tencent,2.731,13.653,0.2731,2.731,1048576,0,0,tencent/ap-guangzhou/kimi-k3
 kimi-k3,moonshot,chat,qwen_ai_platform,2.827,14.133,0.2827,2.827,1048576,0,0,qwen_ai_platform/kimi-k3
 kimi-k3,moonshot,chat,scx-ai,2.83,14.13,0.28,,1048576,0,0,scx-ai/Kimi-K3
@@ -303,6 +303,7 @@ deepseek-v4-pro-0813,deepseek,chat,streamlake,1.32,3.96,0.044,,1049000,0,0,strea
 deepseek-v4-pro-0813,deepseek,chat,tencent,1.32,3.96,0.044,0,1049000,0,0,tencent/deepseek-v4-pro-0813
 deepseek-v4-pro-0813,deepseek,chat,together_ai,1.32,3.96,0.13,,1049000,0,1,together_ai/deepseek-ai/DeepSeek-V4-Pro-0813
 deepseek-v4-pro-0813,deepseek,chat,inferenceapis,1.72,5.15,0.17,,1049000,0,0,inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813
+deepseek-v4.1-flash-1017,deepseek,chat,sail,0.09,0.3,0.006,,1049000,0,0,sail/deepseek-ai/DeepSeek-V4.1-Flash-1017
 deepseek-v4.1-flash-1017,deepseek,chat,deepinfra,0.14,0.42,0.0042,,1049000,0,0,deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1017
 deepseek-v4.1-flash-1017,deepseek,chat,gmi,0.18,0.72,0.0036,,1049000,0,0,gmi/deepseek-ai/deepseek-v4.1-flash-1017
 deepseek-v4.1-flash-1017,deepseek,chat,empiriolabs,0.2,0.8,0.02,,1049000,0,0,empiriolabs/deepseek-v4-1-flash-1017
@@ -1367,6 +1368,12 @@ deepseek-r1-distill-qwen-32b,deepseek,chat,novita,0.3,0.3,,,131072,0,0,novita/de
 deepseek-r1-distill-qwen-32b,deepseek,chat,cloudflare,0.497,4.881,,,131072,0,0,cloudflare/@cf/deepseek-ai/deepseek-r1-distill-qwen-32b
 deepseek-r1-distill-qwen-32b,deepseek,chat,gmi,0.5,0.9,,,131072,0,0,gmi/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
 deepseek-r1-distill-qwen-32b,deepseek,chat,fireworks_ai,0.9,0.9,,,131072,0,0,fireworks_ai/accounts/fireworks/models/deepseek-r1-distill-qwen-32b
+deepseek-v4.1-flash-1214,deepseek,chat,sail,0.09,0.3,0.006,,1048576,0,0,sail/deepseek-ai/DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,empiriolabs,0.1125,0.45,0.00225,,1048576,0,0,empiriolabs/deepseek-v4-1-flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,together_ai,0.24,0.96,0.0048,,1048576,0,0,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,baseten,0.3,1.2,0.007,,1048576,0,0,baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,databricks,0.3,1.2,0.006,0.3,1048576,0,0,databricks/databricks-deepseek-v4-1-flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,lyceum,0.33,1.3,0.033,,1048576,0,0,lyceum/deepseek/deepseek-v4.1-flash-1214
 gemini-2.5-pro,google,chat,databricks,1.24999,9.99999,0.124999,1.24999,1048576,0,1,databricks/databricks-gemini-2-5-pro
 gemini-2.5-pro,google,chat,deepinfra,1.25,10,,,1048576,0,0,deepinfra/google/gemini-2.5-pro
 gemini-2.5-pro,google,chat,gemini,1.25,10,0.125,,1048576,0,1,gemini/gemini-2.5-pro
@@ -1589,6 +1596,13 @@ gpt-5.4-pro,openai,chat,azure_ai,30,180,3,,1050000,0,1,azure_ai/gpt-5.4-pro
 gpt-5.4-pro,openai,chat,gmi,30,180,,,1050000,0,0,gmi/openai/gpt-5.4-pro
 gpt-5.4-pro,openai,chat,openai,30,180,,,1050000,0,0,gpt-5.4-pro
 gpt-5.4-pro,openai,chat,azure,33,198,,,1050000,0,1,azure/eu/gpt-5.4-pro
+gpt-6.3-astra,openai,chat,azure,8,40,0.4,10,922000,0,1,azure/gpt-6.3-astra
+gpt-6.3-astra,openai,chat,bedrock_converse,8,40,0.4,10,922000,0,0,global.openai.gpt-6.3-astra
+gpt-6.3-astra,openai,chat,github_copilot,8,40,0.4,10,922000,0,0,github_copilot/gpt-6.3-astra
+gpt-6.3-astra,openai,chat,openai,8,40,0.4,10,922000,0,0,gpt-6.3-astra
+gpt-6.3-astra,openai,chat,azure,8.8,44,0.44,11,922000,0,1,azure/us/gpt-6.3-astra
+gpt-6.3-astra,openai,chat,bedrock_converse,8.8,44,0.44,11,922000,0,0,us.openai.gpt-6.3-astra
+gpt-6.3-astra,openai,chat,bedrock_mantle,8.8,44,0.44,11,922000,0,0,bedrock_mantle/openai.gpt-6.3-astra
 grok-4.20-non-reasoning,xai,chat,azure_ai,1.25,2.5,1.25,,2000000,0,1,azure_ai/grok-4-20-non-reasoning
 grok-4.20-non-reasoning,xai,chat,perplexity,1.25,2.5,0.2,,2000000,0,0,perplexity/xai/grok-4.20-non-reasoning
 grok-4.20-non-reasoning,xai,chat,vertex_ai,1.25,2.5,0.2,,2000000,0,0,vertex_ai/xai/grok-4.20-non-reasoning
@@ -1736,10 +1750,6 @@ deepseek-v4.1-flash-1017-fast,deepseek,chat,databricks,0.59997,2.40002,0.014,0.5
 deepseek-v4.1-flash-1017-fast,deepseek,chat,baseten,0.6,2.4,0.014,,1048576,0,0,baseten/deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast
 deepseek-v4.1-flash-1017-fast,deepseek,chat,nebius,0.6,2.4,0.012,,1048576,0,0,nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast
 deepseek-v4.1-flash-1017-fast,deepseek,chat,together_ai,0.6,2.4,0.012,,1048576,0,0,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast
-deepseek-v4.1-flash-1214,deepseek,chat,empiriolabs,0.1125,0.45,0.00225,,1048576,0,0,empiriolabs/deepseek-v4-1-flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,baseten,0.3,1.2,0.007,,1048576,0,0,baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,databricks,0.3,1.2,0.006,0.3,1048576,0,0,databricks/databricks-deepseek-v4-1-flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,lyceum,0.33,1.3,0.033,,1048576,0,0,lyceum/deepseek/deepseek-v4.1-flash-1214
 deepseek-v4.1-flash-fast,deepseek,chat,coralbricks,0.01,1.2,0,0.09,1048576,0,0,coralbricks/deepseek-v4.1-flash-fast
 deepseek-v4.1-flash-fast,deepseek,chat,refuseless,0.05,0.15,0.003,,1048576,0,0,refuseless/deepseek-v4.1-flash-fast
 deepseek-v4.1-flash-fast,deepseek,chat,baseten,0.6,2.4,0.014,,1048576,0,0,baseten/deepseek-ai/DeepSeek-V4.1-Flash-Fast
@@ -1774,11 +1784,6 @@ gpt-5.5-pro,openai,chat,databricks,30,180,30,30,1050000,0,0,databricks/databrick
 gpt-5.5-pro,openai,chat,aihubmix,30,180,,,1050000,0,0,aihubmix/gpt-5.5-pro
 gpt-5.5-pro,openai,chat,azure,30,180,3,,1050000,0,0,azure/gpt-5.5-pro
 gpt-5.5-pro,openai,chat,openai,30,180,,,1050000,0,0,gpt-5.5-pro
-gpt-6.3-astra,openai,chat,bedrock_converse,8,40,0.4,10,922000,0,0,global.openai.gpt-6.3-astra
-gpt-6.3-astra,openai,chat,github_copilot,8,40,0.4,10,922000,0,0,github_copilot/gpt-6.3-astra
-gpt-6.3-astra,openai,chat,openai,8,40,0.4,10,922000,0,0,gpt-6.3-astra
-gpt-6.3-astra,openai,chat,bedrock_converse,8.8,44,0.44,11,922000,0,0,us.openai.gpt-6.3-astra
-gpt-6.3-astra,openai,chat,bedrock_mantle,8.8,44,0.44,11,922000,0,0,bedrock_mantle/openai.gpt-6.3-astra
 gpt-oss-safeguard-20b,openai,chat,bedrock_converse,0.07,0.2,,,131072,0,0,openai.gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,bedrock_mantle,0.07,0.2,,,131072,0,0,bedrock_mantle/openai.gpt-oss-safeguard-20b
 gpt-oss-safeguard-20b,openai,chat,bedrock_mantle,0.0721,0.206,,,131072,0,0,bedrock_mantle/ap-southeast-2/openai.gpt-oss-safeguard-20b
@@ -2135,6 +2140,9 @@ moonshotai.kimi-k2.5,moonshot,chat,bedrock,0.72,3.6,,,262144,0,1,bedrock/ap-nort
 moonshotai.kimi-k2.5,moonshot,chat,bedrock_mantle,0.72,3.6,,,262144,0,1,bedrock_mantle/ap-northeast-1/moonshotai.kimi-k2.5
 moonshotai.kimi-k2.5,moonshot,chat,bedrock,0.93,4.65,,,262144,0,1,bedrock/eu-west-2/moonshotai.kimi-k2.5
 moonshotai.kimi-k2.5,moonshot,chat,bedrock_mantle,0.93,4.65,,,262144,0,1,bedrock_mantle/eu-west-2/moonshotai.kimi-k2.5
+muse-ember-1.1,other,chat,meta,0.07,0.35,0.002,,1048576,0,0,meta/muse-ember-1.1
+muse-ember-1.1,other,chat,vertex_ai,0.07,0.35,0.002,,1048576,0,0,vertex_ai/meta/muse-ember-1.1
+muse-ember-1.1,other,chat,empiriolabs,0.09,0.44,0.003,,1048576,0,0,empiriolabs/muse-ember-1-1
 muse-spark-1.1,other,chat,empiriolabs,1.25,4.25,1,,1048576,0,0,empiriolabs/muse-spark-1-1
 muse-spark-1.1,other,chat,meta,1.25,4.25,0.15,,1048576,0,0,meta/muse-spark-1.1
 muse-spark-1.1,other,chat,kyma,1.542,5.243,,,1048576,0,0,kyma/muse-spark-1.1
@@ -2647,8 +2655,6 @@ morph-v3-fast,other,chat,morph,0.8,1.2,,,32768,0,0,morph/morph-v3-fast
 morph-v3-fast,other,chat,vercel_ai_gateway,0.8,1.2,,,32768,0,0,vercel_ai_gateway/morph/morph-v3-fast
 morph-v3-large,other,chat,morph,0.9,1.9,,,32768,0,0,morph/morph-v3-large
 morph-v3-large,other,chat,vercel_ai_gateway,0.9,1.9,,,32768,0,0,vercel_ai_gateway/morph/morph-v3-large
-muse-ember-1-1,other,chat,meta,0,0,0,,1048576,1,0,meta/muse-ember-1.1
-muse-ember-1-1,other,chat,empiriolabs,0.09,0.44,0.003,,1048576,0,0,empiriolabs/muse-ember-1-1
 muse-ember-1.0,other,chat,meta,0.1,0.5,0.004,,1048576,0,0,meta/muse-ember-1.0
 muse-ember-1.0,other,chat,vertex_ai,0.1,0.5,0.004,,1048576,0,0,vertex_ai/meta/muse-ember-1.0
 muse-spark-1.2-contributor,other,chat,meta,0.1,0.2,0.002,,1048576,0,1,meta/muse-spark-1.2-contributor
@@ -2926,6 +2932,8 @@ deepseek-v4-pro:variant2,deepseek,chat,empiriolabs,1.7,3.4,0.15,,1000000,0,0,emp
 deepseek-v4-pro:variant3,deepseek,chat,empiriolabs,2.55,5.1,0.24,,1000000,0,0,empiriolabs/deepseek-v4-pro:variant3
 deepseek-v4.1-flash-1017-maas,deepseek,chat,vertex_ai-deepseek_models,0.3,1.2,0.006,,1048576,0,0,vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas
 deepseek-v4.1-flash-1017-spot,deepseek,chat,together_ai,0.2,0.8,0.004,,1048576,0,0,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot
+deepseek-v4.1-flash-1214-fast,deepseek,chat,baseten,0.6,2.4,0.014,,1048576,0,0,baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast
+deepseek-v4.1-flash-1214-spot,deepseek,chat,together_ai,0.06,0.24,0.0012,,1048576,0,0,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot
 deepseek-v4.1-flash-260910,deepseek,chat,streamlake,0.3,1.2,0.006,,1048568,0,0,streamlake/deepseek-v4.1-flash-260910
 deepseek-v4.1-flash-abliterated,deepseek,chat,refuseless,0.14,0.5,0.035,,1048576,0,0,refuseless/deepseek-v4.1-flash-abliterated
 deepseek-v4.1-flash-f2,deepseek,chat,wally,0.3,1.2,0.006,,1048576,0,0,wally/deepseek-v4.1-flash-f2
@@ -3134,8 +3142,8 @@ gpt-4,openai,chat,openai,30,60,,,8192,0,1,gpt-4
 gpt-4-0125-preview,openai,chat,azure,10,30,,,128000,0,0,azure/gpt-4-0125-preview
 gpt-4-0613,openai,chat,openai,30,60,,,8192,0,1,ft:gpt-4-0613
 gpt-4-turbo-vision-preview,openai,chat,azure,11,33,,,128000,0,0,azure/gpt-4-turbo-vision-preview
-gpt-4o-mini-search-preview,openai,chat,openai,0.15,0.6,0.075,,128000,0,0,gpt-4o-mini-search-preview
-gpt-4o-search-preview,openai,chat,openai,2.5,10,1.25,,128000,0,0,gpt-4o-search-preview
+gpt-4o-mini-search-preview,openai,chat,openai,0.15,0.6,0.075,,128000,0,1,gpt-4o-mini-search-preview
+gpt-4o-search-preview,openai,chat,openai,2.5,10,1.25,,128000,0,1,gpt-4o-search-preview
 gpt-5-search-api,openai,chat,openai,1.25,10,0.125,,272000,0,0,gpt-5-search-api
 gpt-5.4-high,openai,chat,aihubmix,2.5,15,0.25,,1050000,0,0,aihubmix/gpt-5.4-high
 gpt-5.4-low,openai,chat,aihubmix,2.5,15,0.25,,1050000,0,0,aihubmix/gpt-5.4-low
