@@ -14,14 +14,14 @@ selling *the same weights* at prices that differ by an order of magnitude.
   [`model_prices_and_context_window.json`](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) (MIT)
 
 <!-- BEGIN DATA -->
-_Last rebuilt: 2026-12-17 12:56 UTC_
+_Last rebuilt: 2026-12-18 12:38 UTC_
 
 | | |
 |---|---|
-| Price points | **4,292** |
-| Model families | **1,769** (1,466 chat) |
+| Price points | **4,313** |
+| Model families | **1,775** (1,472 chat) |
 | Providers | **129** |
-| Comparable across providers | **450** |
+| Comparable across providers | **452** |
 | Median price spread | **1.6×** |
 | Widest spread | **40.8×** |
 
@@ -32,7 +32,6 @@ _Last rebuilt: 2026-12-17 12:56 UTC_
 | [llama-3.2-11b-vision-instruct](https://moutsea.github.io/llm-price-index/m/llama-3-2-11b-vision-instruct.html) | Meta | 4 | $0.049 | $2.00 | **40.8×** |
 | [llama-3.1-8b-instruct](https://moutsea.github.io/llm-price-index/m/llama-3-1-8b-instruct.html) | Meta | 6 | $0.020 | $0.720 | **36.0×** |
 | [qwen3-235b-a22b-instruct-2507](https://moutsea.github.io/llm-price-index/m/qwen3-235b-a22b-instruct-2507.html) | Alibaba | 7 | $0.090 | $3.00 | **33.3×** |
-| [gpt-oss-120b](https://moutsea.github.io/llm-price-index/m/gpt-oss-120b.html) | OpenAI | 27 | $0.030 | $0.800 | **26.7×** |
 | [mistral-small-24b-instruct-2501](https://moutsea.github.io/llm-price-index/m/mistral-small-24b-instruct-2501.html) | Mistral | 3 | $0.050 | $0.900 | **18.0×** |
 | [deepseek-r1-0528](https://moutsea.github.io/llm-price-index/m/deepseek-r1-0528.html) | DeepSeek | 9 | $0.200 | $3.00 | **15.0×** |
 | [qwen2.5-coder-32b-instruct](https://moutsea.github.io/llm-price-index/m/qwen2-5-coder-32b-instruct.html) | Alibaba | 4 | $0.060 | $0.870 | **14.5×** |
@@ -44,6 +43,7 @@ _Last rebuilt: 2026-12-17 12:56 UTC_
 | [deepseek-r1](https://moutsea.github.io/llm-price-index/m/deepseek-r1.html) | DeepSeek | 14 | $0.400 | $5.00 | **12.5×** |
 | [deepseek-v3.1](https://moutsea.github.io/llm-price-index/m/deepseek-v3-1.html) | DeepSeek | 11 | $0.250 | $3.00 | **12.0×** |
 | [deepseek-v4.1-flash-fast](https://moutsea.github.io/llm-price-index/m/deepseek-v4-1-flash-fast.html) | DeepSeek | 4 | $0.050 | $0.600 | **12.0×** |
+| [gpt-oss-120b](https://moutsea.github.io/llm-price-index/m/gpt-oss-120b.html) | OpenAI | 27 | $0.030 | $0.350 | **11.7×** |
 <!-- END DATA -->
 
 ## Why this exists
