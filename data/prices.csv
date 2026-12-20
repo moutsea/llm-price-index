@@ -3162,6 +3162,7 @@ glm-5p3-flash,zhipu,chat,fireworks_ai,0.15,0.5,0.03,,1048576,0,0,fireworks_ai/ac
 glm-5p3-flash-flex,zhipu,chat,fireworks_ai,0.075,0.25,0.015,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex
 glm-5p3-flash-flex-spot,zhipu,chat,fireworks_ai,0.0375,0.125,0.0075,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot
 glm-5p3-flash-spot,zhipu,chat,fireworks_ai,0.075,0.25,0.015,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot
+glm-5p3-flash-ultrafast,zhipu,chat,fireworks_ai,0.15,0.5,0.03,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast
 glm-5p3-flash-us,zhipu,chat,fireworks_ai,0.225,0.75,0.045,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us
 glm-5p3-flash-us-spot,zhipu,chat,fireworks_ai,0.1125,0.375,0.0225,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot
 glm-5p3-flex,zhipu,chat,fireworks_ai,0.7,2.2,0.13,,1048576,0,0,fireworks_ai/accounts/fireworks/routers/glm-5p3-flex
@@ -4087,6 +4088,7 @@ bge-base-en-v1.5,other,embedding,together_ai,0.008,0,,,512,0,1,together_ai/BAAI/
 bge-en-icl,other,embedding,nebius,0.01,0,,,32768,0,0,nebius/BAAI/bge-en-icl
 bge-large-en,other,embedding,databricks,0.10003,0,0.10003,0.10003,512,0,0,databricks/databricks-bge-large-en
 bge-reranker-v2-m3,other,rerank,novita,0.01,0.01,,,8000,0,0,novita/baai/bge-reranker-v2-m3
+bivia,other,decisions,bivia,0.042,0,,,,0,0,bivia/bivia
 chatgpt-image,openai,image_generation,openai,5,10,1.25,,,0,1,chatgpt-image-latest
 clairic,other,extraction,cloudflare,0.1,0,,,65536,0,0,cloudflare/clairic
 clef-omni,other,decisions,cloudflare,0.15,0,,,64000,0,0,cloudflare/clef-omni
@@ -4103,6 +4105,7 @@ cohere-rerank-v5-pro,other,rerank,azure_ai,0.05,0,,,32768,0,1,azure_ai/cohere-re
 d1,other,decisions,openrouter,0.02,0,,,65536,0,0,openrouter/liquid/d1
 dall-e-2,openai,image_generation,azure,,0,,,,0,1,azure/standard/1024-x-1024/dall-e-2
 dall-e-3,openai,image_generation,azure,,0,,,,0,0,azure/hd/1024-x-1024/dall-e-3
+dec-1,other,decisions,bivia,0.042,0,,,,0,0,bivia/dec-1
 decision,other,decisions,parallel_ai,0,0,,,32000,1,0,parallel_ai/decision
 deepseek-ocr-maas,deepseek,ocr,vertex_ai,0.3,1.2,,,,0,1,vertex_ai/deepseek-ai/deepseek-ocr-maas
 doubao-embedding,other,embedding,volcengine,0,0,,,4096,1,0,doubao-embedding
