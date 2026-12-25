@@ -14,14 +14,14 @@ selling *the same weights* at prices that differ by an order of magnitude.
   [`model_prices_and_context_window.json`](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) (MIT)
 
 <!-- BEGIN DATA -->
-_Last rebuilt: 2026-12-24 13:46 UTC_
+_Last rebuilt: 2026-12-25 13:40 UTC_
 
 | | |
 |---|---|
-| Price points | **4,419** |
-| Model families | **1,806** (1,496 chat) |
-| Providers | **135** |
-| Comparable across providers | **458** |
+| Price points | **4,547** |
+| Model families | **1,831** (1,518 chat) |
+| Providers | **136** |
+| Comparable across providers | **459** |
 | Median price spread | **1.6×** |
 | Widest spread | **40.8×** |
 
@@ -42,7 +42,7 @@ _Last rebuilt: 2026-12-24 13:46 UTC_
 | [mistral-7b-instruct-v0.1](https://moutsea.github.io/llm-price-index/m/mistral-7b-instruct-v0-1.html) | Mistral | 3 | $0.150 | $1.92 | **12.8×** |
 | [deepseek-r1](https://moutsea.github.io/llm-price-index/m/deepseek-r1.html) | DeepSeek | 14 | $0.400 | $5.00 | **12.5×** |
 | [deepseek-v3.1](https://moutsea.github.io/llm-price-index/m/deepseek-v3-1.html) | DeepSeek | 12 | $0.250 | $3.00 | **12.0×** |
-| [deepseek-v4.1-flash-fast](https://moutsea.github.io/llm-price-index/m/deepseek-v4-1-flash-fast.html) | DeepSeek | 4 | $0.050 | $0.600 | **12.0×** |
+| [deepseek-v4.1-flash-fast](https://moutsea.github.io/llm-price-index/m/deepseek-v4-1-flash-fast.html) | DeepSeek | 6 | $0.050 | $0.600 | **12.0×** |
 | [gpt-oss-120b](https://moutsea.github.io/llm-price-index/m/gpt-oss-120b.html) | OpenAI | 28 | $0.030 | $0.350 | **11.7×** |
 <!-- END DATA -->
 
