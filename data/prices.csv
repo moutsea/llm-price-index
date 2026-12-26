@@ -986,6 +986,17 @@ deepseek,deepseek,chat,fireworks_ai,0.9,0.9,,,1048576,0,0,fireworks_ai/accounts/
 deepseek,deepseek,chat,vercel_ai_gateway,0.9,0.9,,,1048576,0,0,vercel_ai_gateway/deepseek/deepseek-v3
 deepseek,deepseek,chat,together_ai,1.25,1.25,,,1048576,0,1,together_ai/deepseek-ai/DeepSeek-V3
 deepseek,deepseek,chat,replicate,1.45,1.45,,,1048576,0,0,replicate/deepseek-ai/deepseek-v3
+deepseek-v4.1-flash-1214,deepseek,chat,sail,0.09,0.3,0.006,,1048576,0,0,sail/deepseek-ai/DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,empiriolabs,0.1125,0.45,0.00225,,1048576,0,0,empiriolabs/deepseek-v4-1-flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,coreweave,0.15,0.6,0.003,,1048576,0,0,coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,wandb,0.15,0.6,0.003,,1048576,0,0,wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,together_ai,0.24,0.96,0.0048,,1048576,0,0,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,databricks,0.24997,1.00002,0.00497,0.24997,1048576,0,0,databricks/databricks-deepseek-v4-1-flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,baseten,0.25,1,0.005,,1048576,0,0,baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,crusoe,0.29,1.2,0.007,,1048576,0,0,crusoe/deepseek-ai/DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,huawei_maas,0.3,1.2,0.006,,1048576,0,0,huawei_maas/deepseek-v4.1-flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,novita,0.3,1.2,0.006,,1048576,0,0,novita/deepseek/deepseek-v4.1-flash-1214
+deepseek-v4.1-flash-1214,deepseek,chat,lyceum,0.33,1.3,0.033,,1048576,0,0,lyceum/deepseek/deepseek-v4.1-flash-1214
 gemini-3.5-flash,google,chat,deepinfra,1.5,9,,,1048576,0,0,deepinfra/google/gemini-3.5-flash
 gemini-3.5-flash,google,chat,gemini,1.5,9,0.15,,1048576,0,0,gemini/gemini-3.5-flash
 gemini-3.5-flash,google,chat,gmi,1.5,9,0.15,,1048576,0,0,gmi/google/gemini-3.5-flash
@@ -1055,16 +1066,6 @@ deepseek-v3-0324,deepseek,chat,baseten,0.77,0.77,,,163840,0,1,baseten/deepseek-a
 deepseek-v3-0324,deepseek,chat,fireworks_ai,0.9,0.9,,,163840,0,0,fireworks_ai/accounts/fireworks/models/deepseek-v3-0324
 deepseek-v3-0324,deepseek,chat,azure_ai,1.14,4.56,,,163840,0,1,azure_ai/deepseek-v3-0324
 deepseek-v3-0324,deepseek,chat,crusoe,1.5,1.5,,,163840,0,1,crusoe/deepseek-ai/DeepSeek-V3-0324
-deepseek-v4.1-flash-1214,deepseek,chat,sail,0.09,0.3,0.006,,1048576,0,0,sail/deepseek-ai/DeepSeek-V4.1-Flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,empiriolabs,0.1125,0.45,0.00225,,1048576,0,0,empiriolabs/deepseek-v4-1-flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,coreweave,0.15,0.6,0.003,,1048576,0,0,coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,wandb,0.15,0.6,0.003,,1048576,0,0,wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,together_ai,0.24,0.96,0.0048,,1048576,0,0,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,databricks,0.24997,1.00002,0.00497,0.24997,1048576,0,0,databricks/databricks-deepseek-v4-1-flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,baseten,0.25,1,0.005,,1048576,0,0,baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,crusoe,0.29,1.2,0.007,,1048576,0,0,crusoe/deepseek-ai/DeepSeek-V4.1-Flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,novita,0.3,1.2,0.006,,1048576,0,0,novita/deepseek/deepseek-v4.1-flash-1214
-deepseek-v4.1-flash-1214,deepseek,chat,lyceum,0.33,1.3,0.033,,1048576,0,0,lyceum/deepseek/deepseek-v4.1-flash-1214
 gemini-3.8-flash,google,chat,databricks,0.74998,3.74997,0.07497,0.74998,1048576,0,0,databricks/databricks-gemini-3-8-flash
 gemini-3.8-flash,google,chat,gemini,0.75,3.75,0.075,,1048576,0,0,gemini/gemini-3.8-flash
 gemini-3.8-flash,google,chat,github_copilot,0.75,3.75,0.075,,1048576,0,1,github_copilot/gemini-3.8-flash
@@ -2648,9 +2649,9 @@ gpt-audio-1.5,openai,chat,azure,2.5,10,,,128000,0,1,azure/gpt-audio-1.5
 gpt-audio-1.5,openai,chat,openai,2.5,10,,,128000,0,0,gpt-audio-1.5
 gpt-audio-mini,openai,chat,azure,0.6,2.4,,,128000,0,1,azure/gpt-audio-mini
 gpt-audio-mini,openai,chat,openai,0.6,2.4,,,128000,0,1,gpt-audio-mini
-gpt-daybreak-blue-5.6-sol,openai,chat,bedrock_converse,4,20,0.4,5,922000,0,0,global.openai.gpt-daybreak-blue-5.6-sol
-gpt-daybreak-blue-5.6-sol,openai,chat,bedrock_converse,4.4,22,0.44,5.5,922000,0,0,us.openai.gpt-daybreak-blue-5.6-sol
-gpt-daybreak-blue-5.6-sol,openai,chat,bedrock_mantle,4.4,22,0.44,5.5,922000,0,0,bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol
+gpt-daybreak-blue-5.6-sol,openai,chat,bedrock_converse,5,30,0.5,6.25,922000,0,0,global.openai.gpt-daybreak-blue-5.6-sol
+gpt-daybreak-blue-5.6-sol,openai,chat,bedrock_converse,5.5,33,0.55,6.875,922000,0,0,us.openai.gpt-daybreak-blue-5.6-sol
+gpt-daybreak-blue-5.6-sol,openai,chat,bedrock_mantle,5.5,33,0.55,6.875,922000,0,0,bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol
 gpt-daybreak-blue-6-luna,openai,chat,bedrock_converse,0.1,0.5,0.01,0.125,922000,0,0,global.openai.gpt-daybreak-blue-6-luna
 gpt-daybreak-blue-6-luna,openai,chat,bedrock_converse,0.11,0.55,0.011,0.1375,922000,0,0,us.openai.gpt-daybreak-blue-6-luna
 gpt-daybreak-blue-6-luna,openai,chat,bedrock_mantle,0.11,0.55,0.011,0.1375,922000,0,0,bedrock_mantle/openai.gpt-daybreak-blue-6-luna
@@ -3456,6 +3457,7 @@ hunyuanocr,tencent,chat,gmi,0.5,0.5,,,32768,0,0,gmi/tencent/HunyuanOCR
 hy3-preview,other,chat,gmi,0.18,0.6,0.06,,262144,0,0,gmi/tencent/hy3-preview
 hy4-flash-free,other,chat,opencode,0,0,0,,983040,1,0,opencode/hy4-flash-free
 hy4-flash-spot,other,chat,fireworks_ai,0.035,0.1405,0.0015,,524288,0,0,fireworks_ai/accounts/fireworks/routers/hy4-flash-spot
+hy4p1-flash,other,chat,fireworks_ai,0.07,0.281,0.003,,524288,0,0,fireworks_ai/accounts/fireworks/models/hy4p1-flash
 iceman-contributor-free,other,chat,opencode_go,0,0,0,,917504,1,0,opencode_go/iceman-contributor-free
 iceman-free,other,chat,opencode,0,0,0,,262144,1,0,opencode/iceman-free
 inkling-2-mini,other,chat,fireworks_ai,0.15,0.5,0.015,,1048576,0,0,fireworks_ai/accounts/fireworks/models/inkling-2-mini
@@ -4506,6 +4508,9 @@ speech-2.8-turbo,other,audio_speech,replicate,60,,,,,0,0,replicate/minimax/speec
 ssd-1b,other,image_generation,fireworks_ai,0.00013,0.00013,,,4096,0,0,fireworks_ai/accounts/fireworks/models/SSD-1B
 stable-diffusion-xl-1024-v1-0,other,image_generation,fireworks_ai,0.00013,0.00013,,,4096,0,0,fireworks_ai/accounts/fireworks/models/stable-diffusion-xl-1024-v1-0
 strands-decider-2b-hobson,other,decisions,strands_decider,0,0,,,,1,0,strands_decider/strands-decider-2B-hobson-v19
+stt-rt,other,audio_transcription,soniox,4,,,,,0,0,soniox/stt-rt-v6
+stt-rt-preview,other,audio_transcription,soniox,4,,,,,0,0,soniox/stt-rt-preview
+stt-rt-v3-preview,other,audio_transcription,soniox,4,,,,,0,0,soniox/stt-rt-v3-preview
 system.ai.typesafeai-jev-1-16-0,other,decisions,databricks,0.021,0,0.021,0.021,,0,0,databricks/system.ai.typesafeai-jev-1-16-0
 tev1-4b-experimental (decisions),other,decisions,openrouter,0.042,0,,,32768,0,0,openrouter/togethercomputer/tev1-4b-experimental
 text-embedding,other,embedding,empiriolabs,0.088,,,,8192,0,0,empiriolabs/text-embedding-v4
